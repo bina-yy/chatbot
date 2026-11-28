@@ -1,2 +1,6 @@
-streamlit
-openai
+streamlit==1.67.0
+Pillow>=13,<14
+pypdf>=7.2,<8
+google-genai==3.6.1
+# HTTP transport for Poe's official API and Gemini transport errors.
+httpx2>=2,<3

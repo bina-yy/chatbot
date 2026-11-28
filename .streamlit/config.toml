@@ -1,0 +1,48 @@
+[theme]
+base = "light"
+primaryColor = "#2559B8"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F5F6F8"
+textColor = "#18181B"
+borderColor = "#DADDE3"
+codeBackgroundColor = "#F5F6F8"
+linkColor = "#2559B8"
+linkUnderline = true
+font = "Geist, Inter, system-ui, sans-serif"
+codeFont = "Geist Mono, JetBrains Mono, ui-monospace, Consolas, monospace"
+codeFontSize = "0.875rem"
+baseFontSize = 16
+baseFontWeight = 400
+headingFontSizes = ["1.5rem", "1.375rem", "1.125rem", "1rem", "1rem", "0.875rem"]
+headingFontWeights = 600
+baseRadius = "0.5rem"
+buttonRadius = "0.4375rem"
+showWidgetBorder = true
+showSidebarBorder = true
+
+[theme.sidebar]
+backgroundColor = "#F5F6F8"
+secondaryBackgroundColor = "#FFFFFF"
+headingFontSizes = ["1.25rem", "1rem", "0.9375rem", "0.9375rem", "0.875rem", "0.875rem"]
+
+[[theme.fontFaces]]
+family = "Geist"
+url = "app/static/fonts/geist.woff2"
+weight = "100 900"
+style = "normal"
+
+[[theme.fontFaces]]
+family = "Geist Mono"
+url = "app/static/fonts/geist-mono.woff2"
+weight = "100 900"
+style = "normal"
+
+[server]
+maxUploadSize = 5
+enableStaticServing = true
+
+[client]
+showErrorDetails = "none"
+
+[browser]
+gatherUsageStats = false

@@ -1,0 +1,177 @@
+:root {
+    font-size: 100%;
+    --oh-muted: #52525b;
+    --oh-line: #dadde3;
+    --oh-control-border: #808896;
+    --oh-accent: #2559b8;
+    --oh-surface: #ffffff;
+    --oh-secondary: #f5f6f8;
+}
+
+[data-testid="stMainBlockContainer"],
+[data-testid="stBottomBlockContainer"] {
+    box-sizing: border-box;
+    inline-size: 100%;
+    max-inline-size: 48rem;
+    padding-inline: clamp(1rem, 4vw, 2rem);
+}
+
+[data-testid="stMainBlockContainer"] {
+    padding-top: 4.25rem;
+}
+
+[data-testid="stHeader"] {
+    background: var(--oh-surface, #fff);
+    border-bottom: 1px solid var(--oh-line, #dadde3);
+}
+
+.st-key-openhand-header {
+    border-bottom: 1px solid var(--oh-line);
+    padding-block-end: 1rem;
+    gap: .25rem;
+}
+
+.st-key-openhand-header h1 {
+    letter-spacing: -.025em;
+    line-height: 1.25;
+    padding-block: 0;
+}
+
+[data-testid="stCaptionContainer"],
+[data-testid="stCaptionContainer"] p {
+    color: var(--oh-muted);
+    font-size: .875rem;
+    line-height: 1.5;
+}
+
+[data-testid="stMarkdownContainer"] p {
+    line-height: 1.6;
+}
+
+[data-testid="stForm"] {
+    background: var(--oh-surface);
+    padding: clamp(1rem, 4vw, 1.5rem);
+}
+
+[data-testid="stWidgetLabel"] p {
+    font-weight: 550;
+    line-height: 1.4;
+}
+
+[data-testid="stSidebarContent"] {
+    overflow-wrap: anywhere;
+}
+
+[data-testid="stSidebar"] h2 {
+    letter-spacing: 0;
+    padding-block: 0;
+}
+
+[data-testid="stSidebar"] hr {
+    margin-block: .75rem;
+}
+
+[data-testid="stChatMessage"] {
+    background: transparent;
+    border-bottom: 1px solid var(--oh-line);
+    border-radius: 0;
+    column-gap: .75rem;
+    padding: .75rem 0 1rem;
+}
+
+[data-testid="stChatMessageAvatarCustom"] {
+    background: var(--oh-secondary);
+    border: 1px solid var(--oh-line);
+    border-radius: .4375rem;
+    color: var(--oh-muted);
+}
+
+[data-testid="stChatMessageContent"] {
+    min-inline-size: 0;
+    overflow-wrap: anywhere;
+}
+
+[data-testid="stImageContainer"] img {
+    max-inline-size: 100%;
+}
+
+[data-testid="stBottom"] {
+    background: var(--oh-surface);
+    background-image: none;
+    border-top: 1px solid var(--oh-line);
+    box-shadow: none;
+}
+
+[data-testid="stChatInput"] {
+    background: var(--oh-surface);
+}
+
+[data-testid="stChatInput"] > div,
+[data-testid="stTextInput"] [data-baseweb="input"],
+[data-testid="stTextArea"] [data-baseweb="textarea"],
+[data-testid="stBaseButton-secondary"],
+[data-baseweb="select"] > div:first-child {
+    border-color: var(--oh-control-border);
+}
+
+[data-testid="stChatInput"] > div {
+    padding: .375rem .625rem;
+}
+
+[data-testid="stChatInputTextArea"] {
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+[data-testid="stAppViewContainer"] :is(input, textarea)::placeholder {
+    color: var(--oh-muted);
+    opacity: 1;
+}
+
+[data-testid="stButton"] button,
+[data-testid="stFormSubmitButton"] button,
+[data-testid="stCheckbox"] label,
+[data-testid="stExpander"] summary,
+[data-testid="stChatInput"] button {
+    min-block-size: 2.75rem;
+}
+
+[data-testid="stChatInput"] button {
+    min-inline-size: 2.75rem;
+}
+
+[data-testid="stApp"] :is(button, a[href], summary):focus-visible,
+[data-testid="stCheckbox"] label:has(input:focus-visible) {
+    outline: 3px solid var(--oh-accent, #2559b8);
+    outline-offset: 2px;
+}
+
+[data-testid="stChatInput"] > div:has(textarea:focus-visible),
+[data-testid="stTextInput"] [data-baseweb="input"]:has(:focus-visible),
+[data-testid="stTextArea"] [data-baseweb="textarea"]:has(:focus-visible),
+[data-baseweb="select"]:has(:focus-visible) > div:first-child {
+    outline: 3px solid var(--oh-accent, #2559b8);
+    outline-offset: 1px;
+}
+
+@media (max-width: 42rem) {
+    [data-testid="stMainBlockContainer"] {
+        padding-top: 3.75rem;
+    }
+
+    [data-testid="stForm"] [data-testid="stHorizontalBlock"] {
+        flex-wrap: wrap;
+    }
+
+    [data-testid="stForm"] [data-testid="stColumn"] {
+        flex: 1 1 100%;
+        inline-size: 100%;
+        min-inline-size: 0;
+    }
+}
+
+@media (forced-colors: active) {
+    [data-testid="stApp"] :focus-visible {
+        outline-color: Highlight;
+    }
+}

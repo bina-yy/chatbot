@@ -1,4 +1,6 @@
 .streamlit/secrets.toml
+.runtime/
+.env.*
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
